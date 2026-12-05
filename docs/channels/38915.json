@@ -30,14 +30,24 @@
       "synopsis": "",
       "image": "img/programmes/placeholder.svg",
       "_raw": {
-        "program_id": "crid://csi.digitaluk.co.uk/758d4ebf-9b5b-43ed-9b58-f1854a9d173d",
+        "program_id": "crid://www.uk.amcnetworks.com/versions/theasianconnection-00-00/53109339",
         "event_locator": "dvb://233a..9803;8339",
         "main_title": "The Asian Connection",
-        "image_url": "https://img.freeviewplay.tv/ecec884905e83bbf5fe0c3e2e1c4d593c",
+        "image_url": "https://img.freeviewplay.tv/p322936fba4102eb67b05795be354364c",
         "start_time": "2026-12-05T03:05:00+0000",
         "duration": "PT1H45M",
-        "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
-        "uuid": "56c51c7d3b62a7fdb7f250f700a85b06"
+        "on_demand": {
+          "start_of_availability": "2026-12-05T03:05:00+0000",
+          "end_of_availability": "2027-01-04T04:50:00+0000",
+          "player_links": {
+            "tv": {
+              "program_url": "http://fvp-ait-api.ss7.tv/player.aitx?uvid=53109339&stream_id=715&env=prod&product=horror",
+              "template_url": "http://fvp-ait-api.ss7.tv/template.aitx?&env=prod&product=horror"
+            }
+          }
+        },
+        "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
+        "uuid": "103b840b61895508730d8d6c7d2c8085"
       }
     },
     {
@@ -383,14 +393,24 @@
             "synopsis": "",
             "image": "img/programmes/placeholder.svg",
             "_raw": {
-              "program_id": "crid://csi.digitaluk.co.uk/758d4ebf-9b5b-43ed-9b58-f1854a9d173d",
+              "program_id": "crid://www.uk.amcnetworks.com/versions/theasianconnection-00-00/53109339",
               "event_locator": "dvb://233a..9803;8339",
               "main_title": "The Asian Connection",
-              "image_url": "https://img.freeviewplay.tv/ecec884905e83bbf5fe0c3e2e1c4d593c",
+              "image_url": "https://img.freeviewplay.tv/p322936fba4102eb67b05795be354364c",
               "start_time": "2026-12-05T03:05:00+0000",
               "duration": "PT1H45M",
-              "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
-              "uuid": "56c51c7d3b62a7fdb7f250f700a85b06"
+              "on_demand": {
+                "start_of_availability": "2026-12-05T03:05:00+0000",
+                "end_of_availability": "2027-01-04T04:50:00+0000",
+                "player_links": {
+                  "tv": {
+                    "program_url": "http://fvp-ait-api.ss7.tv/player.aitx?uvid=53109339&stream_id=715&env=prod&product=horror",
+                    "template_url": "http://fvp-ait-api.ss7.tv/template.aitx?&env=prod&product=horror"
+                  }
+                }
+              },
+              "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
+              "uuid": "103b840b61895508730d8d6c7d2c8085"
             }
           },
           {
