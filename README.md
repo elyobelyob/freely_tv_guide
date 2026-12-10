@@ -114,8 +114,8 @@ layout_options:
 <!-- CHANNELS_START -->
 | ID | Name | JSON |
 |---:|---|---|
-| 38050 | 4Christmas | [channels/38050.json](https://elyobelyob.github.io/freely_tv_guide/channels/38050.json) |
 | 38051 | 4Homes | [channels/38051.json](https://elyobelyob.github.io/freely_tv_guide/channels/38051.json) |
+| 38050 | 4Life | [channels/38050.json](https://elyobelyob.github.io/freely_tv_guide/channels/38050.json) |
 | 38049 | 4Reality | [channels/38049.json](https://elyobelyob.github.io/freely_tv_guide/channels/38049.json) |
 | 37899 | 4seven | [channels/37899.json](https://elyobelyob.github.io/freely_tv_guide/channels/37899.json) |
 | 38145 | 5 | [channels/38145.json](https://elyobelyob.github.io/freely_tv_guide/channels/38145.json) |
