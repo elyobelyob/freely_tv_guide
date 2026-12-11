@@ -114,8 +114,8 @@ layout_options:
 <!-- CHANNELS_START -->
 | ID | Name | JSON |
 |---:|---|---|
+| 38050 | 4Christmas | [channels/38050.json](https://elyobelyob.github.io/freely_tv_guide/channels/38050.json) |
 | 38051 | 4Homes | [channels/38051.json](https://elyobelyob.github.io/freely_tv_guide/channels/38051.json) |
-| 38050 | 4Life | [channels/38050.json](https://elyobelyob.github.io/freely_tv_guide/channels/38050.json) |
 | 38049 | 4Reality | [channels/38049.json](https://elyobelyob.github.io/freely_tv_guide/channels/38049.json) |
 | 37899 | 4seven | [channels/37899.json](https://elyobelyob.github.io/freely_tv_guide/channels/37899.json) |
 | 38145 | 5 | [channels/38145.json](https://elyobelyob.github.io/freely_tv_guide/channels/38145.json) |
@@ -241,6 +241,7 @@ layout_options:
 | 8452 | Channel 4+1 | [channels/8452.json](https://elyobelyob.github.io/freely_tv_guide/channels/8452.json) |
 | 15448 | Channelbox | [channels/15448.json](https://elyobelyob.github.io/freely_tv_guide/channels/15448.json) |
 | 22848 | Classic FM | [channels/22848.json](https://elyobelyob.github.io/freely_tv_guide/channels/22848.json) |
+| 38708 | DIY SOS on U | [channels/38708.json](https://elyobelyob.github.io/freely_tv_guide/channels/38708.json) |
 | 39429 | DMAX | [channels/39429.json](https://elyobelyob.github.io/freely_tv_guide/channels/39429.json) |
 | 40709 | Daystar | [channels/40709.json](https://elyobelyob.github.io/freely_tv_guide/channels/40709.json) |
 | 37900 | E4 | [channels/37900.json](https://elyobelyob.github.io/freely_tv_guide/channels/37900.json) |
