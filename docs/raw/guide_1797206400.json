@@ -268,7 +268,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -870,7 +870,7 @@
             "duration": "PT45M",
             "on_demand": {
               "start_of_availability": "2026-12-11T13:00:00+0000",
-              "end_of_availability": "2028-01-15T12:58:56+0000",
+              "end_of_availability": "2028-01-15T13:00:01+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m00359hp&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -1873,14 +1873,25 @@
             "uuid": "a7f235ce53e09d77bf85ecf0192a4765"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/19f420a9-4730-4cba-a992-ae70673f0fe9",
+            "program_id": "crid://movida.bebanjo.net/mas/version/79199/242/ASDELIVERED/C",
             "event_locator": "dvb://233a..9401;e76d",
-            "main_title": "Channel 4 News Summary",
-            "image_url": "https://img.freeviewplay.tv/e6e9962f159a7c356d1065bee36e11aff",
+            "main_title": "Channel 4 News",
+            "secondary_title": "20266956. Mon 14 Dec 2026 Midday News",
+            "image_url": "https://img.freeviewplay.tv/p199b114b5106dfc82ff8030d72ccf7e5",
             "start_time": "2026-12-14T12:05:00+0000",
             "duration": "PT5M",
-            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-            "uuid": "c6bd9022ef08afbb06d3b3bfe2337ce7"
+            "on_demand": {
+              "start_of_availability": "2026-12-14T12:10:00+0000",
+              "end_of_availability": "2026-12-15T12:10:59+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "https://ait.channel4.com/ait/content?brand=channel-4-news&programme=79199-242",
+                  "template_url": "https://ait.channel4.com/ait/template"
+                }
+              }
+            },
+            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2.1",
+            "uuid": "16c705eb7018e103c2e3c1d75cc7cdd9"
           },
           {
             "program_id": "crid://csi.digitaluk.co.uk/1abb3510-55a4-4d16-87f9-654607832a7f",
@@ -7489,6 +7500,16 @@
             "image_url": "https://img.freeviewplay.tv/pe9e8dd12fad3f72fcc7a9d15e5c19447",
             "start_time": "2026-12-14T11:10:00+0000",
             "duration": "PT1H5M",
+            "on_demand": {
+              "start_of_availability": "2026-07-31T06:00:00+0000",
+              "end_of_availability": "2027-05-31T22:59:00+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/9D_11232.002",
+                  "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:8",
             "uuid": "844c40a4a56612340034621c428c0154"
           },
@@ -29576,14 +29597,15 @@
             "uuid": "005a4fbe5f3044ddb74983293f1eff27"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/03676685-a26c-4c11-acdc-bbef0602e235",
+            "program_id": "crid://movida.bebanjo.net/mas/version/79199/242/ASDELIVERED/C",
             "event_locator": "dvb://233a..2104;e76d",
-            "main_title": "Channel 4 News Summary",
-            "image_url": "https://img.freeviewplay.tv/e1ab239be7fe5e2a7754b621839f7f9a5",
+            "main_title": "Channel 4 News",
+            "secondary_title": "20266956. Mon 14 Dec 2026 Midday News",
+            "image_url": "https://img.freeviewplay.tv/p199b114b5106dfc82ff8030d72ccf7e5",
             "start_time": "2026-12-14T13:05:00+0000",
             "duration": "PT5M",
-            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-            "uuid": "7c9fd07fe75766a9d1fc49b704e8c0d6"
+            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2.1",
+            "uuid": "5711d0b11cdee642f757af4c613aad90"
           },
           {
             "program_id": "crid://csi.digitaluk.co.uk/3074a75c-e1e1-443d-8ee2-3b1bf14ef336",
@@ -30663,6 +30685,16 @@
             "image_url": "https://img.freeviewplay.tv/pa90c54b583a644e458bd9b8721f8c8b0",
             "start_time": "2026-12-14T11:10:00+0000",
             "duration": "PT55M",
+            "on_demand": {
+              "start_of_availability": "2025-02-22T23:59:00+0000",
+              "end_of_availability": "2027-02-22T23:59:00+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/10_3916_0095.001",
+                  "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:8",
             "uuid": "17b36592374af15689312d0deb46ce63"
           },
@@ -33183,6 +33215,16 @@
             "image_url": "https://img.freeviewplay.tv/pd43a409c1a737e165ad54ff90e2f0983",
             "start_time": "2026-12-14T11:05:00+0000",
             "duration": "PT1H5M",
+            "on_demand": {
+              "start_of_availability": "2024-12-31T00:00:00+0000",
+              "end_of_availability": "2027-12-30T23:59:00+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/1_1125_0006.004",
+                  "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:8",
             "uuid": "c43baf868a338663ec800af45c90f429"
           },
@@ -37705,7 +37747,7 @@
             "event_locator": "dvb://233a..919b;1221",
             "main_title": "One Zoo Three",
             "secondary_title": "Series 5: 3. Go Slow",
-            "image_url": "https://img.freeviewplay.tv/p9388fc35c97163db3530f348127eb5ec",
+            "image_url": "https://img.freeviewplay.tv/pb206a9209040e81ec9b703b895c3dfbd",
             "start_time": "2026-12-14T11:55:00+0000",
             "duration": "PT20M",
             "on_demand": {
@@ -39185,7 +39227,7 @@
             "event_locator": "dvb://233a..919c;3a50",
             "main_title": "My First Festivals",
             "secondary_title": "Series 1: 3. Christmas",
-            "image_url": "https://img.freeviewplay.tv/p0cd7ccc937b5959716b02bfad595a4b3",
+            "image_url": "https://img.freeviewplay.tv/peeea698364046baf774d056dcebb3be5",
             "start_time": "2026-12-14T11:45:00+0000",
             "duration": "PT15M",
             "on_demand": {
@@ -39207,7 +39249,7 @@
             "event_locator": "dvb://233a..919c;3a51",
             "main_title": "Big Cook Little Cook",
             "secondary_title": "Series 1: 17. Busy the Bee",
-            "image_url": "https://img.freeviewplay.tv/p91780ff681653ff8ada9ed61744fa707",
+            "image_url": "https://img.freeviewplay.tv/p873105b7b1e13e57a18b79ccdd955961",
             "start_time": "2026-12-14T12:00:00+0000",
             "duration": "PT20M",
             "on_demand": {
@@ -67611,7 +67653,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -68157,7 +68199,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -68703,7 +68745,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -69249,7 +69291,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -69795,7 +69837,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -70341,7 +70383,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -70887,7 +70929,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -71433,7 +71475,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -71979,7 +72021,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -72525,7 +72567,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -73071,7 +73113,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -73617,7 +73659,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -74185,7 +74227,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -74731,7 +74773,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -75277,7 +75319,7 @@
             "duration": "PT5M",
             "on_demand": {
               "start_of_availability": "2026-12-14T02:13:57+0000",
-              "end_of_availability": "2026-12-21T02:44:24+0000",
+              "end_of_availability": "2026-12-21T02:43:28+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m0035jx8&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -75835,7 +75877,7 @@
             "duration": "PT45M",
             "on_demand": {
               "start_of_availability": "2026-12-11T13:00:00+0000",
-              "end_of_availability": "2028-01-15T12:58:56+0000",
+              "end_of_availability": "2028-01-15T13:00:01+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m00359hp&campaign=catalogue&medium=referral&partner=net.freeviewplay",
@@ -76393,7 +76435,7 @@
             "duration": "PT45M",
             "on_demand": {
               "start_of_availability": "2026-12-11T13:00:00+0000",
-              "end_of_availability": "2028-01-15T12:58:56+0000",
+              "end_of_availability": "2028-01-15T13:00:01+0000",
               "player_links": {
                 "tv": {
                   "program_url": "https://www.live.bbctvapps.co.uk/tap/iplayer/ait/launch/iplayer.aitx?deeplink=tv/playback/urn:bbc:iplayer:episode:m00359hp&campaign=catalogue&medium=referral&partner=net.freeviewplay",
