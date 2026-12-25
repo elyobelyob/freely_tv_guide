@@ -19,6 +19,16 @@
         "image_url": "https://img.freeviewplay.tv/p68bd2db354a0e45d0c458cba5d2afe91",
         "start_time": "2026-12-25T00:55:00+0000",
         "duration": "PT1H",
+        "on_demand": {
+          "start_of_availability": "2024-12-10T10:00:00+0000",
+          "end_of_availability": "2027-12-09T23:59:00+0000",
+          "player_links": {
+            "tv": {
+              "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/9L_79201.001",
+              "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+            }
+          }
+        },
         "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
         "uuid": "50fc612fe5df48da3e54eb5c19ac39f9"
       }
@@ -323,24 +333,6 @@
       }
     },
     {
-      "startTime": "2026-12-25T20:55:00+0000",
-      "duration": 5,
-      "name": "FYI Daily",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "program_id": "crid://csi.digitaluk.co.uk/e0a3bed8-d319-44cb-a533-ab68a6a07d1a",
-        "event_locator": "dvb://233a..209b;31c5",
-        "main_title": "FYI Daily",
-        "image_url": "https://img.freeviewplay.tv/e3a8f23eb21ae92a747c62a341ffa3989",
-        "start_time": "2026-12-25T20:55:00+0000",
-        "duration": "PT5M",
-        "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-        "uuid": "88bff4b83a993f343f251cfc3020799e"
-      }
-    },
-    {
       "startTime": "2026-12-25T21:00:00+0000",
       "duration": 90,
       "name": "GoldenEye",
@@ -432,6 +424,16 @@
               "image_url": "https://img.freeviewplay.tv/p68bd2db354a0e45d0c458cba5d2afe91",
               "start_time": "2026-12-25T00:55:00+0000",
               "duration": "PT1H",
+              "on_demand": {
+                "start_of_availability": "2024-12-10T10:00:00+0000",
+                "end_of_availability": "2027-12-09T23:59:00+0000",
+                "player_links": {
+                  "tv": {
+                    "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/9L_79201.001",
+                    "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                  }
+                }
+              },
               "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
               "uuid": "50fc612fe5df48da3e54eb5c19ac39f9"
             }
@@ -733,24 +735,6 @@
               "duration": "PT1H",
               "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:1",
               "uuid": "50aaa5f4842c752791146d4a1801ed54"
-            }
-          },
-          {
-            "startTime": "2026-12-25T20:55:00+0000",
-            "duration": 5,
-            "name": "FYI Daily",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "program_id": "crid://csi.digitaluk.co.uk/e0a3bed8-d319-44cb-a533-ab68a6a07d1a",
-              "event_locator": "dvb://233a..209b;31c5",
-              "main_title": "FYI Daily",
-              "image_url": "https://img.freeviewplay.tv/e3a8f23eb21ae92a747c62a341ffa3989",
-              "start_time": "2026-12-25T20:55:00+0000",
-              "duration": "PT5M",
-              "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-              "uuid": "88bff4b83a993f343f251cfc3020799e"
             }
           },
           {
