@@ -1796,6 +1796,16 @@
             "image_url": "https://img.freeviewplay.tv/p35168553dc493703325da6493795ef6c",
             "start_time": "2026-12-30T03:50:00+0000",
             "duration": "PT50M",
+            "on_demand": {
+              "start_of_availability": "2023-07-11T19:00:43+0000",
+              "end_of_availability": "2027-04-24T19:00:43+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "https://cassie-auth.channel5.com/freeviewplay/ait/C5440660012.xml",
+                  "template_url": "https://cassie-auth.channel5.com/freeviewplay/ait/template.xml"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:6",
             "uuid": "f641ec34e8e99811fcd2fb14f8ec3442"
           },
@@ -2402,6 +2412,16 @@
             "image_url": "https://img.freeviewplay.tv/pce37bb95d4ff4bb89a3b9e0d9f6d1427",
             "start_time": "2026-12-30T03:35:00+0000",
             "duration": "PT50M",
+            "on_demand": {
+              "start_of_availability": "2025-02-13T16:56:06+0000",
+              "end_of_availability": "2029-10-27T22:59:00+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/10_4934_0089.001",
+                  "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
             "uuid": "ca00d36b4002c6351ee1043364819b66"
           },
@@ -20420,16 +20440,6 @@
             "duration": "PT55M31S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
             "uuid": "a0700ad6f828e5822020b1ecfed48d58"
-          },
-          {
-            "program_id": "crid://csi.digitaluk.co.uk/87c57c26-84ea-42bf-a230-e820c1348626",
-            "event_locator": "dvb://233a..9806;63e4",
-            "main_title": "A Most Violent Man",
-            "image_url": "https://img.freeviewplay.tv/edbeb9075c42c678786c7b41bd01f1032",
-            "start_time": "2026-12-30T23:17:44+0000",
-            "duration": "PT55M32S",
-            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-            "uuid": "0b494af75052c2224ff957d746df67b8"
           }
         ]
       },
@@ -21884,16 +21894,6 @@
             "uuid": "39b9c8835155eb615466aa1715ebecff"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/7e4a3ec1-2c8e-419e-b6a4-9416520ce136",
-            "event_locator": "dvb://233a..9807;b328",
-            "main_title": "Buried Alive",
-            "image_url": "https://img.freeviewplay.tv/eaa9750acbae18092c6049ff1d94c30a7",
-            "start_time": "2026-12-30T01:01:06+0000",
-            "duration": "PT56M40S",
-            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-            "uuid": "9268886aca680f76efc9df83ebac7f69"
-          },
-          {
             "program_id": "crid://csi.digitaluk.co.uk/33e96a1e-2407-417d-9a2b-08cad6a24a4b",
             "event_locator": "dvb://233a..9807;d025",
             "main_title": "Wood Chipper Murder",
@@ -21924,214 +21924,204 @@
             "uuid": "c5b69f20d541deb1e2babc85a9443eb4"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/ff8b5146-572b-4a3c-a32b-83b86eb0e1cd",
-            "event_locator": "dvb://233a..9807;defb",
+            "program_id": "crid://csi.digitaluk.co.uk/81b82780-cb0d-404d-82f0-c93d14fca532",
+            "event_locator": "dvb://233a..9807;a40d",
             "main_title": "The Murder of Rosa Morales",
             "image_url": "https://img.freeviewplay.tv/e4fba825c6ecd381695ef090d7e83201f",
             "start_time": "2026-12-30T05:00:00+0000",
             "duration": "PT54M41S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "74a176fa7ed71351f15bf59594d192dd"
+            "uuid": "2ca4e4fa539b3d02cc37d945e3d4883d"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/955d2975-257c-4e8a-8e2d-fa9a3941639c",
-            "event_locator": "dvb://233a..9807;defc",
+            "program_id": "crid://csi.digitaluk.co.uk/121104b8-d79b-4380-b1d1-6401db2390cf",
+            "event_locator": "dvb://233a..9807;a40f",
             "main_title": "Tortured Love",
             "image_url": "https://img.freeviewplay.tv/e5a1acd3c9a9e68a56011a3825726776e",
             "start_time": "2026-12-30T05:54:41+0000",
             "duration": "PT54M43S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "8009735c88283f30fcacab28557c3022"
+            "uuid": "88cb1907bf6048a033d300f8b4394b6f"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/bbfe8d1c-0968-4d2b-aaed-e69c22729252",
-            "event_locator": "dvb://233a..9807;defd",
+            "program_id": "crid://csi.digitaluk.co.uk/ddc5138e-b205-4e0d-b5b9-b776b12e0309",
+            "event_locator": "dvb://233a..9807;a410",
             "main_title": "The Tantra Rapist",
-            "image_url": "https://img.freeviewplay.tv/ed07b55a9336696f43f4888dd42e0e209",
+            "image_url": "https://img.freeviewplay.tv/ef6b76035c7e2a3338e78c463b98b5530",
             "start_time": "2026-12-30T06:49:24+0000",
             "duration": "PT55M59S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "171925e670d24a4d0d0c93291689fe82"
+            "uuid": "2ea66e70ea41ecc44094e5a038625e63"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/3583e31d-75e8-4ef8-a566-8b12bb5571d6",
-            "event_locator": "dvb://233a..9807;defe",
+            "program_id": "crid://csi.digitaluk.co.uk/ec29100e-e7d7-4e11-bf5d-838000719120",
+            "event_locator": "dvb://233a..9807;a411",
             "main_title": "Tragedy in the Canyon",
-            "image_url": "https://img.freeviewplay.tv/e5eaa38d3091d210c03aca20626cc2eaa",
+            "image_url": "https://img.freeviewplay.tv/ecb8ae85fd12d19aa3bcd9fd94f8cdb20",
             "start_time": "2026-12-30T07:45:23+0000",
             "duration": "PT52M32S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "048c36f7f9836f63af011cb644ae203a"
+            "uuid": "5da75d30a33fb5932f7d823cedc3e434"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/c2961526-09e6-40c4-b366-989ff3d5d632",
-            "event_locator": "dvb://233a..9807;df00",
+            "program_id": "crid://csi.digitaluk.co.uk/41ff8fe0-6885-4207-a60e-32b92a21f6c9",
+            "event_locator": "dvb://233a..9807;a413",
             "main_title": "Treacherous Encounter",
             "image_url": "https://img.freeviewplay.tv/e181356dab4e73921de579cd30957e08b",
             "start_time": "2026-12-30T08:37:55+0000",
             "duration": "PT55M5S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "45d6eac17ffeb0bbd2a7ae896250b4ec"
+            "uuid": "47f1a6186ba4eefa17834aca1e8156e5"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/d2920ecb-6389-4931-925f-43e338a25a52",
-            "event_locator": "dvb://233a..9807;df01",
+            "program_id": "crid://csi.digitaluk.co.uk/458e4b90-bcdc-4d9e-ab69-d79a2a3630b1",
+            "event_locator": "dvb://233a..9807;a414",
             "main_title": "The Murder Of Baby Doe",
             "image_url": "https://img.freeviewplay.tv/ebc66ada13e1f5b7e5bf5fbec96b8159a",
             "start_time": "2026-12-30T09:33:00+0000",
             "duration": "PT55M18S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "aab930dc936aa6eb279454b12b08ede2"
+            "uuid": "ba91879f560126bf48bd380a23f12655"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/d9729af4-4c1d-4229-9913-44003185d7c3",
-            "event_locator": "dvb://233a..9807;df02",
+            "program_id": "crid://csi.digitaluk.co.uk/adb0cb55-ee2e-4545-a593-6ee43a33b8a3",
+            "event_locator": "dvb://233a..9807;a415",
             "main_title": "The Road Rage Killer",
-            "image_url": "https://img.freeviewplay.tv/e064093b6e1385a7f768c0827f27a410c",
+            "image_url": "https://img.freeviewplay.tv/e967ca93d2350f48918f6e3ee06235b87",
             "start_time": "2026-12-30T10:28:18+0000",
             "duration": "PT54M58S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "b5e6de42e4e8ac9d4f46d60a763d5494"
+            "uuid": "126cb5c51cd53e2e8dbd07ff575db9d2"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/0cafd454-3e66-4eac-a789-a2bab997c0e7",
-            "event_locator": "dvb://233a..9807;df04",
+            "program_id": "crid://csi.digitaluk.co.uk/f2216f1d-9a1f-4aaa-898f-9b863c5114bc",
+            "event_locator": "dvb://233a..9807;a417",
             "main_title": "The Murder of David Jackson",
             "image_url": "https://img.freeviewplay.tv/ecb0a9dc4552ae2c640036fb9f4bc2393",
             "start_time": "2026-12-30T11:23:16+0000",
             "duration": "PT55M46S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "ffbe9faac3416dc49bf2f012e2743197"
+            "uuid": "1ba7188a4815859f4812eae2cf30acc4"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/af275482-3a1d-4777-9fd2-e8a10e1bed45",
-            "event_locator": "dvb://233a..9807;df06",
+            "program_id": "crid://csi.digitaluk.co.uk/af095d33-bc88-4093-af27-9d8f35849fc8",
+            "event_locator": "dvb://233a..9807;a418",
             "main_title": "The Consummate Murder",
             "image_url": "https://img.freeviewplay.tv/ea000262993f6260fd5a276716347f850",
             "start_time": "2026-12-30T12:19:02+0000",
             "duration": "PT56M9S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "fac5fba180ad42f82b634eae9a1f17ce"
+            "uuid": "da9b69d37c2a62bcb13698520d485300"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/921bc444-724f-421c-a5fc-b361001bcf85",
-            "event_locator": "dvb://233a..9807;df08",
+            "program_id": "crid://csi.digitaluk.co.uk/3ad6658d-d159-4efa-aa68-4ef8bd593196",
+            "event_locator": "dvb://233a..9807;a41b",
             "main_title": "Lured to Death",
-            "image_url": "https://img.freeviewplay.tv/ed6e996685025e0e01e68044dc0955e06",
+            "image_url": "https://img.freeviewplay.tv/edce65110a6a8cae92ad5004a307a88cf",
             "start_time": "2026-12-30T13:15:11+0000",
             "duration": "PT54M55S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "3530020ca8d5b3fe847f50b0536b52e4"
+            "uuid": "ffa825831310f8fdb1ba393e799b803b"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/f5241315-1c77-4b6f-a1e4-25550f00f874",
-            "event_locator": "dvb://233a..9807;df09",
+            "program_id": "crid://csi.digitaluk.co.uk/d781c3f9-69b0-4e9c-8918-aa5681da6376",
+            "event_locator": "dvb://233a..9807;a41c",
             "main_title": "Nightclub Nightmare",
             "image_url": "https://img.freeviewplay.tv/eb7f5abff272c7427fa7a26e941f8be5e",
             "start_time": "2026-12-30T14:10:06+0000",
             "duration": "PT55M25S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "04818f30fe67110f61a15969f4e119ae"
+            "uuid": "c23cc3006328db71353cbd7809f7f907"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/c40b0956-c6ba-4c2f-a705-4dd814a9c8a7",
-            "event_locator": "dvb://233a..9807;df0a",
+            "program_id": "crid://csi.digitaluk.co.uk/6d6de3b8-53b8-4532-b4ad-e3b849097b9c",
+            "event_locator": "dvb://233a..9807;a41e",
             "main_title": "Terror on Thanksgiving",
             "image_url": "https://img.freeviewplay.tv/edde2eadb16b5abc286f309f459ae0f23",
             "start_time": "2026-12-30T15:05:31+0000",
             "duration": "PT55M36S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "fa5b7b51436254fd0d6a7e3987a73067"
+            "uuid": "9a234115832be950ff516b664b530ad2"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/ce001050-c986-4cea-9d58-cb6f90fa5c29",
-            "event_locator": "dvb://233a..9807;df0b",
+            "program_id": "crid://csi.digitaluk.co.uk/e0fee695-e213-4836-9684-66f95ace1342",
+            "event_locator": "dvb://233a..9807;a41f",
             "main_title": "Moonlight Intruder",
             "image_url": "https://img.freeviewplay.tv/eb05ed880b704c5f238689bcffd7a92a3",
             "start_time": "2026-12-30T16:01:07+0000",
             "duration": "PT55M22S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "415dd10357119956578ed968daf38958"
+            "uuid": "ded5e97956bdda3a16539ebdfa955014"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/c97e95ae-bcb8-4ba6-8d35-8f0bfab67cfa",
-            "event_locator": "dvb://233a..9807;df0c",
+            "program_id": "crid://csi.digitaluk.co.uk/71b71105-f4e9-4a0f-9f31-1a140aba8c08",
+            "event_locator": "dvb://233a..9807;a420",
             "main_title": "Serial Rapist in Sacramento",
             "image_url": "https://img.freeviewplay.tv/e1169ec0d124d62b9f21842830f15c1f7",
             "start_time": "2026-12-30T16:56:29+0000",
             "duration": "PT54M38S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "fd6ed3314d731c17c06e97f4e37f80f4"
+            "uuid": "1655266e7295e63de3dc2ceb84de3b88"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/d8b7dd2c-0c75-437a-8d5c-11727cecc1b1",
-            "event_locator": "dvb://233a..9807;df0e",
+            "program_id": "crid://csi.digitaluk.co.uk/01502345-6d45-4487-8bcc-8cc12d3a29cc",
+            "event_locator": "dvb://233a..9807;a421",
             "main_title": "Highway Horror",
-            "image_url": "https://img.freeviewplay.tv/ef79ebc8b2673019e53d17da03736ce23",
+            "image_url": "https://img.freeviewplay.tv/e1258ee81f3701979a92f841d0f374e2b",
             "start_time": "2026-12-30T17:51:07+0000",
             "duration": "PT55M36S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "d3f5c8abeea050102cc08b3cc295db7f"
+            "uuid": "88c79fd455815905680abe07a2baa584"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/856fe216-2e99-4591-81db-6990893a0d36",
-            "event_locator": "dvb://233a..9807;df0f",
+            "program_id": "crid://csi.digitaluk.co.uk/b9e20d6b-b908-4e80-8d8b-c007d965586a",
+            "event_locator": "dvb://233a..9807;a422",
             "main_title": "The Orem Murders",
             "image_url": "https://img.freeviewplay.tv/e5609fb5d978f18d3e4968f1aed7d7081",
             "start_time": "2026-12-30T18:46:43+0000",
             "duration": "PT55M27S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "57f2c57c41c599cca8962b4e9bb0ddbc"
+            "uuid": "b5faf849a8adc173c735529b0d71072d"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/553a8038-0182-46d4-bb02-2efc43ca3854",
-            "event_locator": "dvb://233a..9807;df10",
+            "program_id": "crid://csi.digitaluk.co.uk/7a1d19be-bc23-4210-b2ce-943ca2770a35",
+            "event_locator": "dvb://233a..9807;a423",
             "main_title": "The Murder of Belen Perez",
             "image_url": "https://img.freeviewplay.tv/ede1e1b742b4917a94c538ab88a1bcb92",
             "start_time": "2026-12-30T19:42:10+0000",
             "duration": "PT55M51S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "7dae869033812fed65a13b322a770b8b"
+            "uuid": "325147fee51307fa1264a1f59a04209d"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/5bb77c72-0e88-4d93-adcf-dbf6d3e01a8f",
-            "event_locator": "dvb://233a..9807;df11",
+            "program_id": "crid://csi.digitaluk.co.uk/a83bba94-7b1b-4b41-9e30-3ffe9ae5e97d",
+            "event_locator": "dvb://233a..9807;a424",
             "main_title": "The Murder Of Rachel Manning",
             "image_url": "https://img.freeviewplay.tv/eb617e21a33b59ca84f6ab8f13c091710",
             "start_time": "2026-12-30T20:38:01+0000",
             "duration": "PT54M49S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "994bbd0d6bd09c351e918e3d811ece27"
+            "uuid": "d96282596f09dce923c7353333d3eb9d"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/9b65c8d5-f7ae-45e8-b2e4-4d4441f88f99",
-            "event_locator": "dvb://233a..9807;df13",
+            "program_id": "crid://csi.digitaluk.co.uk/9b9cf5b7-c569-4726-a43a-e9ddde3d5aa1",
+            "event_locator": "dvb://233a..9807;a425",
             "main_title": "Mapping a Murder",
             "image_url": "https://img.freeviewplay.tv/e4345c6034893a32d9485fb85d6b80d2f",
             "start_time": "2026-12-30T21:32:50+0000",
             "duration": "PT56M4S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "3f454cc136bc9a3daf3b473f0cd5315e"
+            "uuid": "3aafec6484792d3c7313eeb73a41fcba"
           },
           {
-            "program_id": "crid://csi.digitaluk.co.uk/fa9c1ca7-ac99-4452-b3b0-566e0744ed10",
-            "event_locator": "dvb://233a..9807;df14",
+            "program_id": "crid://csi.digitaluk.co.uk/c98816d2-92d1-47e0-8cb9-b8856dd722ad",
+            "event_locator": "dvb://233a..9807;a426",
             "main_title": "Greens Prairie Murder",
             "image_url": "https://img.freeviewplay.tv/e40cf3d37c80e0f1967f8453fb19f0d03",
             "start_time": "2026-12-30T22:28:54+0000",
             "duration": "PT55M56S",
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "3ea0cf50161e99196c991af27022f1b2"
-          },
-          {
-            "program_id": "crid://csi.digitaluk.co.uk/5ecc7efe-e148-41b2-a1c5-0cfc1546f067",
-            "event_locator": "dvb://233a..9807;df16",
-            "main_title": "The Murder of Susannah Chase",
-            "image_url": "https://img.freeviewplay.tv/eecc0a9f5a79c60f5b3431582e4b58221",
-            "start_time": "2026-12-30T23:24:50+0000",
-            "duration": "PT55M53S",
-            "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:0",
-            "uuid": "805e79a2cf248f9dcdb2b71625f6e434"
+            "uuid": "210734acc6062eceec99852c5c6e6da3"
           }
         ]
       },
@@ -29528,6 +29518,16 @@
             "image_url": "https://img.freeviewplay.tv/p35d1af4fa6c2cbcf667d9557397033a8",
             "start_time": "2026-12-30T03:45:00+0000",
             "duration": "PT55M",
+            "on_demand": {
+              "start_of_availability": "2024-11-30T19:00:00+0000",
+              "end_of_availability": "2027-11-30T23:59:00+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/9D_12022.003",
+                  "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:8",
             "uuid": "91ce6af783f667bc943509411f55671f"
           },
@@ -30069,6 +30069,16 @@
             "image_url": "https://img.freeviewplay.tv/p4885ca537d466b2cf93eee09ae253f2d",
             "start_time": "2026-12-30T02:05:00+0000",
             "duration": "PT2H35M",
+            "on_demand": {
+              "start_of_availability": "2026-12-30T03:40:00+0000",
+              "end_of_availability": "2027-02-28T03:40:59+0000",
+              "player_links": {
+                "tv": {
+                  "program_url": "https://ait.channel4.com/ait/content?brand=the-worst-person-in-the-world&programme=74621-001",
+                  "template_url": "https://ait.channel4.com/ait/template"
+                }
+              }
+            },
             "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:1",
             "uuid": "e8025dc9f88838d8ceb456c6d7cd65bd"
           },
