@@ -7,19 +7,30 @@
     {
       "startTime": "2027-01-02T00:00:00+0000",
       "duration": 15,
-      "name": "ITV News",
-      "description": "",
+      "name": "ITV News at Ten",
+      "description": "Series 12: Episode 1",
       "synopsis": "",
       "image": "img/programmes/placeholder.svg",
       "_raw": {
-        "program_id": "crid://csi.digitaluk.co.uk/db64cff9-9bd9-479b-87d8-654c99e6a5f8",
+        "program_id": "crid://jvp.itv.com/1mcmtcb_version",
         "event_locator": "dvb://233a..20a9;7c94",
-        "main_title": "ITV News",
-        "image_url": "https://img.freeviewplay.tv/e23aadd50280046c638f251bf84753dec",
+        "main_title": "ITV News at Ten",
+        "secondary_title": "Series 12: Episode 1",
+        "image_url": "https://img.freeviewplay.tv/p870f4ea15913323ba80d297915fce74e",
         "start_time": "2027-01-02T00:00:00+0000",
         "duration": "PT15M",
+        "on_demand": {
+          "start_of_availability": "2027-01-01T23:11:39+0000",
+          "end_of_availability": "2027-01-02T23:59:00+0000",
+          "player_links": {
+            "tv": {
+              "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/2_4409_2887.001",
+              "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+            }
+          }
+        },
         "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-        "uuid": "8e386164c4a273311293467736e5e341"
+        "uuid": "2205a5ddce965c7129c26ddb6c99807d"
       }
     },
     {
@@ -37,6 +48,16 @@
         "image_url": "https://img.freeviewplay.tv/paa12c774a2571fe3d61dbafb6a763796",
         "start_time": "2027-01-02T00:15:00+0000",
         "duration": "PT1H",
+        "on_demand": {
+          "start_of_availability": "2026-12-28T22:01:14+0000",
+          "end_of_availability": "2031-12-19T23:59:00+0000",
+          "player_links": {
+            "tv": {
+              "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/2_5234_0011.001",
+              "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+            }
+          }
+        },
         "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
         "uuid": "6989780491e5b85bdc86662978d29119"
       }
@@ -403,19 +424,30 @@
           {
             "startTime": "2027-01-02T00:00:00+0000",
             "duration": 15,
-            "name": "ITV News",
-            "description": "",
+            "name": "ITV News at Ten",
+            "description": "Series 12: Episode 1",
             "synopsis": "",
             "image": "img/programmes/placeholder.svg",
             "_raw": {
-              "program_id": "crid://csi.digitaluk.co.uk/db64cff9-9bd9-479b-87d8-654c99e6a5f8",
+              "program_id": "crid://jvp.itv.com/1mcmtcb_version",
               "event_locator": "dvb://233a..20a9;7c94",
-              "main_title": "ITV News",
-              "image_url": "https://img.freeviewplay.tv/e23aadd50280046c638f251bf84753dec",
+              "main_title": "ITV News at Ten",
+              "secondary_title": "Series 12: Episode 1",
+              "image_url": "https://img.freeviewplay.tv/p870f4ea15913323ba80d297915fce74e",
               "start_time": "2027-01-02T00:00:00+0000",
               "duration": "PT15M",
+              "on_demand": {
+                "start_of_availability": "2027-01-01T23:11:39+0000",
+                "end_of_availability": "2027-01-02T23:59:00+0000",
+                "player_links": {
+                  "tv": {
+                    "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/2_4409_2887.001",
+                    "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                  }
+                }
+              },
               "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:2",
-              "uuid": "8e386164c4a273311293467736e5e341"
+              "uuid": "2205a5ddce965c7129c26ddb6c99807d"
             }
           },
           {
@@ -433,6 +465,16 @@
               "image_url": "https://img.freeviewplay.tv/paa12c774a2571fe3d61dbafb6a763796",
               "start_time": "2027-01-02T00:15:00+0000",
               "duration": "PT1H",
+              "on_demand": {
+                "start_of_availability": "2026-12-28T22:01:14+0000",
+                "end_of_availability": "2031-12-19T23:59:00+0000",
+                "player_links": {
+                  "tv": {
+                    "program_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/content/2_5234_0011.001",
+                    "template_url": "http://aitlauncher.10ft.itv.com/platform/itvonline/freeview/app-info/template"
+                  }
+                }
+              },
               "genre": "urn:fvc:metadata:cs:ContentSubjectCS:2014-07:3",
               "uuid": "6989780491e5b85bdc86662978d29119"
             }
